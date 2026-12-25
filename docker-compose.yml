@@ -1,0 +1,7 @@
+services:
+  tomcat:
+    build: .
+    image: myweb-app:v1
+    container_name: tomcatapp
+    ports:
+      - "8080:8080"
