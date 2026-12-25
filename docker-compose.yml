@@ -4,4 +4,4 @@ services:
     image: myweb-app:v1
     container_name: tomcatapp
     ports:
-      - "8080:8080"
+      - "8083:8080"
